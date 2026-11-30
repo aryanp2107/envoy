@@ -78,19 +78,19 @@ Panel k values follow pre-registered thresholds (n ≥ 150 → k=20; 75–149
 → k=15; 40–74 → k=10; 20–39 → k=5). Values may adjust downward as
 post-QC counts are finalized per clade.
 
-| Clade     | n (post-QC) | Panel k | Backups | Region                          |
-|-----------|-------------|---------|---------|---------------------------------|
-| C         | pending     | 20      | +2      | Sub-Saharan Africa, India       |
-| B         | pending     | 20      | +2      | Americas, W. Europe, Australia  |
-| CRF01_AE  | pending     | 20      | +2      | Southeast Asia                  |
-| CRF02_AG  | pending     | 20      | +2      | West Africa                     |
-| A1        | pending     | 20      | +2      | East Africa                     |
-| A6        | pending     | 20      | +2      | Russia, FSU                     |
-| D         | pending     | 20      | +2      | East/Central Africa             |
-| CRF07_BC  | pending     | 20      | +2      | China                           |
-| G         | pending     | 20      | +2      | West/Central Africa             |
-| F1        | pending     | 15      | +2      | South America, Romania          |
-| CRF08_BC  | pending     | 10      | +1      | China                           |
+| Clade | n (post-QC) | Panel k | Backups | Region |
+|---|---|---|---|---|
+| A6 | 286 | 20 | 2 per cluster | Eastern Europe / Russia |
+| A1 | 394 | 20 | 2 per cluster | East Africa |
+| B | 4015 | 20 | 2 per cluster | North America / W. Europe |
+| C | 2347 | 20 | 2 per cluster | Sub-Saharan Africa |
+| D | 261 | 20 | 2 per cluster | East Africa |
+| F1 | 139 | 20 | 2 per cluster | South America / E. Europe |
+| G | 165 | 20 | 2 per cluster | West Africa |
+| CRF01_AE | 1154 | 20 | 2 per cluster | SE Asia |
+| CRF02_AG | 309 | 20 | 2 per cluster | W./C. Africa |
+| CRF07_BC | 286 | 20 | 2 per cluster | China |
+| CRF08_BC | 69 | 10 | 2 per cluster | China |
 
 **Downloads**: panels will be released as FASTA + CSV bundles in the
 v0.1.0 GitHub release (link forthcoming), mirrored on Zenodo for a
